@@ -126,6 +126,7 @@ export const en = {
     about: "A modern platform for managing hostel rooms, meals and daily market expenses.",
     links: "Quick links",
     contact: "Contact",
+    developer: "Developer contact",
     rights: "All rights reserved.",
     address: "Hostel Office, Shahid Monayem Chhatrabas",
   },
