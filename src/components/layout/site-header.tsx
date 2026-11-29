@@ -65,8 +65,8 @@ export function SiteHeader() {
       <div className="h-0.5 w-full bg-gradient-to-r from-primary via-violet-500 to-brass" aria-hidden="true" />
       <div className="container flex h-16 items-center justify-between gap-3">
         <Link href="/" className="flex min-w-0 items-center gap-2.5 rounded-lg focus-ring" aria-label={t("brand.name")}>
-          <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-primary to-violet-600 shadow-glow">
-            <LogoMark className="size-7" />
+          <span className="grid size-10 shrink-0 place-items-center rounded-full bg-card shadow-sm ring-1 ring-border/70">
+            <LogoMark className="size-9" />
           </span>
           <span className="flex min-w-0 flex-col leading-tight">
             <span className="truncate text-sm font-semibold tracking-tight sm:text-[15px]">{t("brand.name")}</span>

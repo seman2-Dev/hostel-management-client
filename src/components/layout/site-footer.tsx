@@ -23,7 +23,7 @@ export function SiteFooter() {
         <div className="space-y-3">
           <div className="flex items-center gap-2.5">
             <span className="grid size-9 place-items-center rounded-lg border border-border/70 bg-card">
-              <LogoMark className="size-6" />
+              <LogoMark className="size-8" />
             </span>
             <span className="font-semibold tracking-tight">{t("brand.name")}</span>
           </div>
